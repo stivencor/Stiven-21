@@ -291,14 +291,14 @@ JavaScript               3 repos             █░░░░░░░░░░�
 ## 📝 Actividad Reciente
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#29](https://github.com/stivencor/nebulosa_os/pull/29) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
-2. 💪 Opened PR [#29](https://github.com/stivencor/nebulosa_os/pull/29) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
-3. 🎉 Merged PR [#28](https://github.com/stivencor/nebulosa_os/pull/28) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
-4. 💪 Opened PR [#28](https://github.com/stivencor/nebulosa_os/pull/28) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
-5. 🎉 Merged PR [#27](https://github.com/stivencor/nebulosa_os/pull/27) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
-6. 💪 Opened PR [#27](https://github.com/stivencor/nebulosa_os/pull/27) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
-7. 🎉 Merged PR [#26](https://github.com/stivencor/nebulosa_os/pull/26) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
-8. 💪 Opened PR [#26](https://github.com/stivencor/nebulosa_os/pull/26) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
+1. 🎉 Merged PR [#30](https://github.com/stivencor/nebulosa_os/pull/30) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
+2. 💪 Opened PR [#30](https://github.com/stivencor/nebulosa_os/pull/30) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
+3. 🎉 Merged PR [#29](https://github.com/stivencor/nebulosa_os/pull/29) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
+4. 💪 Opened PR [#29](https://github.com/stivencor/nebulosa_os/pull/29) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
+5. 🎉 Merged PR [#28](https://github.com/stivencor/nebulosa_os/pull/28) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
+6. 💪 Opened PR [#28](https://github.com/stivencor/nebulosa_os/pull/28) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
+7. 🎉 Merged PR [#27](https://github.com/stivencor/nebulosa_os/pull/27) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
+8. 💪 Opened PR [#27](https://github.com/stivencor/nebulosa_os/pull/27) in [stivencor/nebulosa_os](https://github.com/stivencor/nebulosa_os)
 <!--END_SECTION:activity-->
 
 ---
